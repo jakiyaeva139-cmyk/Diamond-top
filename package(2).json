@@ -1,0 +1,12 @@
+{
+  "name": "dep-mohammad",
+  "version": "1.0.0",
+  "description": "DEP MOHAMMAD - Free Fire Topup Website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
